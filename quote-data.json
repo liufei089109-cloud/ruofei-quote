@@ -1,7 +1,7 @@
 {
-  "dateIso": "2026-12-21",
-  "dateText": "2026年12月21日",
-  "generatedAt": "2026-12-23 11:40:32",
+  "dateIso": "2026-12-23",
+  "dateText": "2026年12月23日",
+  "generatedAt": "2026-12-24 13:50:08",
   "totalItems": 346,
   "items": [
     {
@@ -12,18 +12,18 @@
       "model": "iphone DUO 256G",
       "isInquire": false,
       "note": "",
-      "minPrice": 15350,
-      "maxPrice": 15450,
-      "samePrice": false,
+      "minPrice": 15250,
+      "maxPrice": 15250,
+      "samePrice": true,
       "variants": [
         {
           "color": "黑",
-          "price": 15350,
+          "price": 15250,
           "inquire": false
         },
         {
           "color": "白",
-          "price": 15450,
+          "price": 15250,
           "inquire": false
         }
       ]
@@ -36,18 +36,18 @@
       "model": "iphone DUO 512G",
       "isInquire": false,
       "note": "",
-      "minPrice": 17250,
-      "maxPrice": 17350,
+      "minPrice": 17150,
+      "maxPrice": 17200,
       "samePrice": false,
       "variants": [
         {
           "color": "黑",
-          "price": 17250,
+          "price": 17150,
           "inquire": false
         },
         {
           "color": "白",
-          "price": 17350,
+          "price": 17200,
           "inquire": false
         }
       ]
@@ -60,18 +60,18 @@
       "model": "iphone DUO 1T",
       "isInquire": false,
       "note": "",
-      "minPrice": 21150,
-      "maxPrice": 21250,
-      "samePrice": false,
+      "minPrice": 21050,
+      "maxPrice": 21050,
+      "samePrice": true,
       "variants": [
         {
           "color": "黑",
-          "price": 21250,
+          "price": 21050,
           "inquire": false
         },
         {
           "color": "白",
-          "price": 21150,
+          "price": 21050,
           "inquire": false
         }
       ]
@@ -84,18 +84,18 @@
       "model": "iphone DUO 2T",
       "isInquire": false,
       "note": "",
-      "minPrice": 25750,
-      "maxPrice": 25750,
+      "minPrice": 25650,
+      "maxPrice": 25650,
       "samePrice": true,
       "variants": [
         {
           "color": "黑",
-          "price": 25750,
+          "price": 25650,
           "inquire": false
         },
         {
           "color": "白",
-          "price": 25750,
+          "price": 25650,
           "inquire": false
         }
       ]
@@ -108,28 +108,28 @@
       "model": "iphone18pro 256G",
       "isInquire": false,
       "note": "",
-      "minPrice": 9370,
-      "maxPrice": 9500,
+      "minPrice": 9160,
+      "maxPrice": 9400,
       "samePrice": false,
       "variants": [
         {
           "color": "黑",
-          "price": 9440,
+          "price": 9400,
           "inquire": false
         },
         {
           "color": "银",
-          "price": 9500,
+          "price": 9380,
           "inquire": false
         },
         {
           "color": "红",
-          "price": 9370,
+          "price": 9280,
           "inquire": false
         },
         {
           "color": "蓝",
-          "price": 9380,
+          "price": 9160,
           "inquire": false
         }
       ]
@@ -142,28 +142,28 @@
       "model": "iphone18pro 512G",
       "isInquire": false,
       "note": "",
-      "minPrice": 11360,
-      "maxPrice": 11360,
-      "samePrice": true,
+      "minPrice": 11380,
+      "maxPrice": 11390,
+      "samePrice": false,
       "variants": [
         {
           "color": "黑",
-          "price": 11360,
+          "price": 11380,
           "inquire": false
         },
         {
           "color": "银",
-          "price": 11360,
+          "price": 11390,
           "inquire": false
         },
         {
           "color": "红",
-          "price": 11360,
+          "price": 11390,
           "inquire": false
         },
         {
           "color": "蓝",
-          "price": 11360,
+          "price": 11390,
           "inquire": false
         }
       ]
@@ -176,28 +176,28 @@
       "model": "iphone18pro 1T",
       "isInquire": false,
       "note": "",
-      "minPrice": 14780,
-      "maxPrice": 15030,
+      "minPrice": 14770,
+      "maxPrice": 15020,
       "samePrice": false,
       "variants": [
         {
           "color": "黑",
-          "price": 14950,
+          "price": 14900,
           "inquire": false
         },
         {
           "color": "银",
-          "price": 14780,
+          "price": 14850,
           "inquire": false
         },
         {
           "color": "红",
-          "price": 15030,
+          "price": 15020,
           "inquire": false
         },
         {
           "color": "蓝",
-          "price": 14780,
+          "price": 14770,
           "inquire": false
         }
       ]
@@ -244,28 +244,28 @@
       "model": "iPhone18proMax 256G",
       "isInquire": false,
       "note": "",
-      "minPrice": 10260,
-      "maxPrice": 10400,
+      "minPrice": 10150,
+      "maxPrice": 10360,
       "samePrice": false,
       "variants": [
         {
           "color": "黑",
-          "price": 10380,
+          "price": 10360,
           "inquire": false
         },
         {
           "color": "银",
-          "price": 10400,
+          "price": 10230,
           "inquire": false
         },
         {
           "color": "红",
-          "price": 10380,
+          "price": 10230,
           "inquire": false
         },
         {
           "color": "蓝",
-          "price": 10260,
+          "price": 10150,
           "inquire": false
         }
       ]
@@ -278,28 +278,28 @@
       "model": "iPhone18proMax 512G",
       "isInquire": false,
       "note": "",
-      "minPrice": 12250,
-      "maxPrice": 12250,
-      "samePrice": true,
+      "minPrice": 12070,
+      "maxPrice": 12200,
+      "samePrice": false,
       "variants": [
         {
           "color": "黑",
-          "price": 12250,
+          "price": 12200,
           "inquire": false
         },
         {
           "color": "银",
-          "price": 12250,
+          "price": 12150,
           "inquire": false
         },
         {
           "color": "红",
-          "price": 12250,
+          "price": 12140,
           "inquire": false
         },
         {
           "color": "蓝",
-          "price": 12250,
+          "price": 12070,
           "inquire": false
         }
       ]
@@ -312,28 +312,28 @@
       "model": "iPhone18proMax 1T",
       "isInquire": false,
       "note": "",
-      "minPrice": 15700,
-      "maxPrice": 15930,
+      "minPrice": 15720,
+      "maxPrice": 15970,
       "samePrice": false,
       "variants": [
         {
           "color": "黑",
-          "price": 15910,
-          "inquire": false
-        },
-        {
-          "color": "银",
-          "price": 15830,
-          "inquire": false
-        },
-        {
-          "color": "红",
           "price": 15930,
           "inquire": false
         },
         {
+          "color": "银",
+          "price": 15880,
+          "inquire": false
+        },
+        {
+          "color": "红",
+          "price": 15970,
+          "inquire": false
+        },
+        {
           "color": "蓝",
-          "price": 15700,
+          "price": 15720,
           "inquire": false
         }
       ]
@@ -347,7 +347,7 @@
       "isInquire": false,
       "note": "",
       "minPrice": 19000,
-      "maxPrice": 19800,
+      "maxPrice": 19700,
       "samePrice": false,
       "variants": [
         {
@@ -362,7 +362,7 @@
         },
         {
           "color": "红",
-          "price": 19800,
+          "price": 19700,
           "inquire": false
         },
         {
@@ -380,33 +380,33 @@
       "model": "iPhone17 256G",
       "isInquire": false,
       "note": "",
-      "minPrice": 5720,
-      "maxPrice": 5730,
-      "samePrice": false,
+      "minPrice": 5710,
+      "maxPrice": 5710,
+      "samePrice": true,
       "variants": [
         {
           "color": "黑",
-          "price": 5730,
+          "price": 5710,
           "inquire": false
         },
         {
           "color": "白",
-          "price": 5720,
+          "price": 5710,
           "inquire": false
         },
         {
           "color": "蓝",
-          "price": 5720,
+          "price": 5710,
           "inquire": false
         },
         {
           "color": "紫",
-          "price": 5720,
+          "price": 5710,
           "inquire": false
         },
         {
           "color": "绿",
-          "price": 5720,
+          "price": 5710,
           "inquire": false
         }
       ]
@@ -419,13 +419,13 @@
       "model": "iPhone17 512G",
       "isInquire": false,
       "note": "",
-      "minPrice": 7750,
-      "maxPrice": 7840,
+      "minPrice": 7730,
+      "maxPrice": 7870,
       "samePrice": false,
       "variants": [
         {
           "color": "黑",
-          "price": 7810,
+          "price": 7870,
           "inquire": false
         },
         {
@@ -440,12 +440,12 @@
         },
         {
           "color": "紫",
-          "price": 7840,
+          "price": 7860,
           "inquire": false
         },
         {
           "color": "绿",
-          "price": 7750,
+          "price": 7730,
           "inquire": false
         }
       ]
@@ -459,17 +459,17 @@
       "isInquire": false,
       "note": "",
       "minPrice": 7850,
-      "maxPrice": 7990,
+      "maxPrice": 8030,
       "samePrice": false,
       "variants": [
         {
           "color": "白",
-          "price": 7990,
+          "price": 8030,
           "inquire": false
         },
         {
           "color": "橙",
-          "price": 7890,
+          "price": 7910,
           "inquire": false
         },
         {
@@ -488,12 +488,12 @@
       "isInquire": false,
       "note": "",
       "minPrice": 10110,
-      "maxPrice": 10470,
+      "maxPrice": 10490,
       "samePrice": false,
       "variants": [
         {
           "color": "白",
-          "price": 10470,
+          "price": 10490,
           "inquire": false
         },
         {
@@ -503,7 +503,7 @@
         },
         {
           "color": "蓝",
-          "price": 10180,
+          "price": 10170,
           "inquire": false
         }
       ]
@@ -545,18 +545,18 @@
       "model": "iPhone17proMax 256G",
       "isInquire": false,
       "note": "",
-      "minPrice": 8770,
-      "maxPrice": 9070,
+      "minPrice": 8750,
+      "maxPrice": 9060,
       "samePrice": false,
       "variants": [
         {
           "color": "白",
-          "price": 9070,
+          "price": 9060,
           "inquire": false
         },
         {
           "color": "橙",
-          "price": 8770,
+          "price": 8750,
           "inquire": false
         },
         {
@@ -575,17 +575,17 @@
       "isInquire": false,
       "note": "",
       "minPrice": 10670,
-      "maxPrice": 11320,
+      "maxPrice": 11300,
       "samePrice": false,
       "variants": [
         {
           "color": "白",
-          "price": 11320,
+          "price": 11300,
           "inquire": false
         },
         {
           "color": "蓝",
-          "price": 10990,
+          "price": 10980,
           "inquire": false
         },
         {
@@ -603,23 +603,23 @@
       "model": "iPhone17proMax 1T",
       "isInquire": false,
       "note": "",
-      "minPrice": 13200,
-      "maxPrice": 13650,
+      "minPrice": 13180,
+      "maxPrice": 13670,
       "samePrice": false,
       "variants": [
         {
           "color": "白",
-          "price": 13650,
+          "price": 13670,
           "inquire": false
         },
         {
           "color": "蓝",
-          "price": 13200,
+          "price": 13180,
           "inquire": false
         },
         {
           "color": "橙",
-          "price": 13200,
+          "price": 13180,
           "inquire": false
         }
       ]
@@ -710,17 +710,17 @@
       "isInquire": false,
       "note": "",
       "minPrice": 4730,
-      "maxPrice": 4770,
+      "maxPrice": 4800,
       "samePrice": false,
       "variants": [
         {
           "color": "黑",
-          "price": 4770,
+          "price": 4800,
           "inquire": false
         },
         {
           "color": "白",
-          "price": 4770,
+          "price": 4790,
           "inquire": false
         },
         {
@@ -1053,23 +1053,23 @@
       "model": "2025款11代pad 128G",
       "isInquire": false,
       "note": "",
-      "minPrice": 3400,
-      "maxPrice": 3440,
-      "samePrice": false,
+      "minPrice": 3420,
+      "maxPrice": 3420,
+      "samePrice": true,
       "variants": [
         {
           "color": "银",
-          "price": 3440,
+          "price": 3420,
           "inquire": false
         },
         {
           "color": "蓝",
-          "price": 3410,
+          "price": 3420,
           "inquire": false
         },
         {
           "color": "粉",
-          "price": 3400,
+          "price": 3420,
           "inquire": false
         }
       ]
@@ -1082,23 +1082,23 @@
       "model": "2025款11代pad 256G",
       "isInquire": false,
       "note": "",
-      "minPrice": 3910,
-      "maxPrice": 3910,
-      "samePrice": true,
+      "minPrice": 3900,
+      "maxPrice": 3920,
+      "samePrice": false,
       "variants": [
         {
           "color": "银",
-          "price": 3910,
+          "price": 3900,
           "inquire": false
         },
         {
           "color": "蓝",
-          "price": 3910,
+          "price": 3920,
           "inquire": false
         },
         {
           "color": "粉",
-          "price": 3910,
+          "price": 3900,
           "inquire": false
         }
       ]
@@ -1111,28 +1111,28 @@
       "model": "iPad 26款 Air8 11寸 128G",
       "isInquire": false,
       "note": "",
-      "minPrice": 5120,
-      "maxPrice": 5120,
-      "samePrice": true,
+      "minPrice": 5100,
+      "maxPrice": 5110,
+      "samePrice": false,
       "variants": [
         {
           "color": "灰",
-          "price": 5120,
+          "price": 5100,
           "inquire": false
         },
         {
           "color": "蓝",
-          "price": 5120,
+          "price": 5100,
           "inquire": false
         },
         {
           "color": "星光",
-          "price": 5120,
+          "price": 5110,
           "inquire": false
         },
         {
           "color": "紫",
-          "price": 5120,
+          "price": 5100,
           "inquire": false
         }
       ]
@@ -1145,28 +1145,28 @@
       "model": "iPad 26款 Air8 11寸 256G",
       "isInquire": false,
       "note": "",
-      "minPrice": 5800,
-      "maxPrice": 5800,
+      "minPrice": 5780,
+      "maxPrice": 5780,
       "samePrice": true,
       "variants": [
         {
           "color": "灰",
-          "price": 5800,
+          "price": 5780,
           "inquire": false
         },
         {
           "color": "蓝",
-          "price": 5800,
+          "price": 5780,
           "inquire": false
         },
         {
           "color": "星光",
-          "price": 5800,
+          "price": 5780,
           "inquire": false
         },
         {
           "color": "紫",
-          "price": 5800,
+          "price": 5780,
           "inquire": false
         }
       ]
@@ -1209,12 +1209,12 @@
       "isInquire": false,
       "note": "",
       "minPrice": 7300,
-      "maxPrice": 7320,
+      "maxPrice": 7330,
       "samePrice": false,
       "variants": [
         {
           "color": "灰",
-          "price": 7320,
+          "price": 7330,
           "inquire": false
         },
         {
@@ -1242,18 +1242,18 @@
       "model": "iPad 25款11寸pro 256G",
       "isInquire": false,
       "note": "",
-      "minPrice": 9370,
-      "maxPrice": 9370,
+      "minPrice": 9620,
+      "maxPrice": 9620,
       "samePrice": true,
       "variants": [
         {
           "color": "黑",
-          "price": 9370,
+          "price": 9620,
           "inquire": false
         },
         {
           "color": "银",
-          "price": 9370,
+          "price": 9620,
           "inquire": false
         }
       ]
@@ -1266,18 +1266,18 @@
       "model": "iPad 25款11寸pro 512G",
       "isInquire": false,
       "note": "",
-      "minPrice": 10730,
-      "maxPrice": 10730,
+      "minPrice": 10930,
+      "maxPrice": 10930,
       "samePrice": true,
       "variants": [
         {
           "color": "黑",
-          "price": 10730,
+          "price": 10930,
           "inquire": false
         },
         {
           "color": "银",
-          "price": 10730,
+          "price": 10930,
           "inquire": false
         }
       ]
@@ -1338,18 +1338,18 @@
       "model": "iPad 25款13寸pro 512G",
       "isInquire": false,
       "note": "",
-      "minPrice": 13110,
-      "maxPrice": 13250,
+      "minPrice": 13300,
+      "maxPrice": 13330,
       "samePrice": false,
       "variants": [
         {
           "color": "黑",
-          "price": 13250,
+          "price": 13330,
           "inquire": false
         },
         {
           "color": "银",
-          "price": 13110,
+          "price": 13300,
           "inquire": false
         }
       ]
@@ -1434,18 +1434,18 @@
       "model": "iPad 新款 mini 8 512G",
       "isInquire": false,
       "note": "",
-      "minPrice": 7480,
-      "maxPrice": 7530,
+      "minPrice": 7450,
+      "maxPrice": 7500,
       "samePrice": false,
       "variants": [
         {
           "color": "午夜色",
-          "price": 7480,
+          "price": 7450,
           "inquire": false
         },
         {
           "color": "星光色",
-          "price": 7530,
+          "price": 7500,
           "inquire": false
         }
       ]
@@ -2546,7 +2546,7 @@
       "variants": [
         {
           "color": "黑",
-          "price": 14500,
+          "price": 14600,
           "inquire": false
         },
         {
@@ -2585,7 +2585,7 @@
       "variants": [
         {
           "color": "黑",
-          "price": 17100,
+          "price": 17200,
           "inquire": false
         },
         {
@@ -2624,7 +2624,7 @@
       "variants": [
         {
           "color": "黑",
-          "price": 18200,
+          "price": 18400,
           "inquire": false
         },
         {
@@ -2639,7 +2639,7 @@
         },
         {
           "color": "紫",
-          "price": 18200,
+          "price": 18400,
           "inquire": false
         },
         {
